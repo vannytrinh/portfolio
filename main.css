@@ -1,0 +1,187 @@
+body {
+    font-family: Figtree, sans-serif;
+    margin: 0;
+    padding: 0px;
+    background-color: #fff7ec;
+}
+
+.page-content {
+  padding: 32px 150px; 
+}
+
+h1 { 
+  font-weight: normal; 
+  text-align: center;
+  background-color: #F9CBD6;
+  padding: 2px;
+  border-radius: 25px;
+}
+
+h3 {
+  font-weight: normal;
+
+}
+
+p {
+  font-size: 16px;
+}
+
+/* --- Navigation Menu --- */
+.navigation-menu {
+  list-style-type: none;
+  margin: 0;
+  padding: 0 150px 0 0;
+  background-color: #442f2a;
+
+  display: flex;
+  align-items: center;
+}
+
+.nav-name {
+  margin-right: auto;        /* pushes other items to the right */
+  color: white;
+  padding: 18px 150px;
+  font-size: 18px;
+}
+
+
+.navigation-menu li a {
+  display: block;
+  color: white;
+  padding: 20px 18px;
+  font-size: 1.1rem;
+  text-decoration: none;
+}
+
+.navigation-menu li a:hover {
+  background-color: #eeccca;
+}
+
+.navigation-menu li a.active {
+  background-color: #8e756e;
+  font-weight: 600; /* semi bold */
+}
+
+
+/* --- Experience Section Container --- */
+
+.experience-section {
+    margin: auto;
+    padding: 10px;
+}
+
+/* --- Each Experience Row --- */
+.experience-item {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    gap: 0px;
+    margin-bottom: 50px;
+    align-items: flex-start;
+}
+
+/* Date column */
+.experience-date {
+    font-size: 1.1rem;
+    font-weight: 500;
+}
+
+/* Main content box */
+
+.experience-title {
+    font-size: 1.4rem;
+    margin: 0;
+    padding-bottom: 5px;
+}
+
+/* Makes the company link subtle */
+.experience-company {
+font-size: 1.2rem;
+    margin-top: 5px;
+    color: #444;               /* soft dark gray */
+    text-decoration: none;       /* no underline */
+    font-weight: 500;            /* slightly bold but clean */
+    position: relative;          /* needed for arrow positioning */
+    padding-right: 14px;         /* leave room for arrow */
+}
+
+/* Hover style */
+.experience-company:hover {
+    text-decoration: underline;
+    color: #222;                 /* slightly darker on hover */
+}
+
+/* On hover, arrow becomes darker */
+.experience-company:hover::after {
+    opacity: 1;
+}
+
+.experience-description {
+    margin-top: 10px;
+    line-height: 1.6;
+}
+
+/* --- Research Section --- */
+
+.paper-item, .poster-item {
+    margin-bottom: 40px;
+}
+
+.paper-title, .poster-title {
+    font-size: 1.4rem;
+    margin: 0;
+    padding-bottom: 5px;
+}
+
+.paper-details, .poster-details {
+    margin-top: 0px;
+    line-height: 1.6;
+}
+
+.poster-image {
+    border-style: solid;
+}
+
+/* Makes the company link subtle */
+.paper-link {
+    color: #444;               /* soft dark gray */
+    text-decoration: none;       /* no underline */
+}
+
+/* Hover style */
+.paper-link:hover {
+    text-decoration: underline;
+    color: #222;                 /* slightly darker on hover */
+}
+
+/* Show poster button */
+.toggle-image-btn {
+    display: block;
+    margin-bottom: 10px;
+    background: none;
+    border: none;
+    padding: 0;
+    margin-top: -10px;
+    color: #666;
+    font-size: 0.9rem;
+    cursor: pointer;
+}
+
+.toggle-image-btn:hover {
+  text-decoration: underline;
+  color: #000;
+}
+
+/* --- Projects Section --- */
+#projects-section {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.project-item {
+    background-color: white;
+    flex: 0 1 30%;
+    margin: 10px;
+    border: 1px solid #ccc;
+    box-shadow: 2px 2px 6px 0px  rgba(0,0,0,0.3);
+    height: 400px;
+}
